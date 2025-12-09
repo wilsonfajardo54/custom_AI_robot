@@ -3,7 +3,7 @@
 # Filename    : Main.py
 # Description : This is the Freenove Three-wheeled Smart Car for Raspberry Pi the Server code.
 #               Execute this file with Python3.
-# auther      : www.freenove.com
+# auther      : www.freenove.com + Wilson Fajrdo
 # modification: 2020/03/26
 ########################################################################
 
